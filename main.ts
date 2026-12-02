@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 
-const pitch = 'Borrowed Body: possess guards to escape your cell, but every body you return remembers what you did in it.';
+const pitch = 'Borrowed Body: possess guards to escape your cell, but every body you return remembers your face.';
 
 const out = '/output/entry.txt';
 mkdirSync(dirname(out), { recursive: true });
